@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Damian.</h1>
-<h3 align="center">An NLP Data Scientist from Romania.</h3>
+<h3 align="center">An AI Engineer</h3>
 
 - 🔭 I’m currently working on **LLMs - Large Language Models**.
 

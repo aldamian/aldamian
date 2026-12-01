@@ -1,33 +1,42 @@
-<h1 align="center">Hi 👋, I'm Damian.</h1>
-<h3 align="center">An AI Engineer</h3>
+<h1 align="center">Hi, I'm Damian 👋</h1>
+<h3 align="center">Senior AI Engineer · Production LLM, RAG &amp; document-intelligence systems</h3>
 
-- 🔭 I’m currently working on **LLMs - Large Language Models**.
+I build applied ML systems that move from proof of concept to production: document-processing pipelines, RAG applications, fine-tuned LLMs, and the Python services that run them. I've done this across healthcare, life sciences, enterprise, and cybersecurity.
 
-- 🌱 I’m currently learning **RAG - Retrieval Augmented Generation**.
+### 🔭 What I work on
 
-<h3 align="left">Connect with me:</h3>
+- **Document intelligence at scale:** duplicate detection, categorization, and table extraction for healthcare documents. In the pilot, a 40-document review went from ~200 hours of manual analysis to ~4 hours, at ~95% SME-validated accuracy.
+- **RAG in production:** a multilingual support assistant serving 2,000+ monthly users, with 67% of requests resolved automatically.
+- **LLM fine-tuning:** LoRA/QLoRA for request routing (accuracy from 92% to 98%) and text-to-SQL (execution accuracy from 24% to 81% using synthetic data).
+- **LLM safety and evaluation:** guardrails against unsafe input and prompt injection, Ragas, and LLM-as-judge pipelines.
+
+### 🛠️ Stack
+
+**ML / GenAI:** PyTorch, Hugging Face Transformers, LangChain, LlamaIndex, scikit-learn, XGBoost, Weights &amp; Biases<br>
+**Backend:** Python, FastAPI, Django, async processing, PostgreSQL (pgvector), FAISS<br>
+**Cloud:** Azure (Document Intelligence, AI Search, Blob/Queue Storage), AWS (EC2, Lambda, S3), Docker, CI/CD
 
 <p align="left">
-   <a href="https://linkedin.com/in/aldamian" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aldamian" height="30" width="40" />
-   </a> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-   </a> 
-   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-   </a> 
-   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> 
-   </a> 
-   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> 
-   </a> 
-   <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-   </a> 
-   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
-   <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-</p>
+### 📄 Publication
 
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=aldamian&show_icons=true&locale=en&layout=compact" alt="aldamian" />
-</p>
+[Experimental Results on Synthetic Data Generation in UE 5 for Real-World Object Detection](https://ieeexplore.ieee.org/document/10171761) (EMES 2023, IEEE)
+
+### 🔒 A note on this profile
+
+Most of my professional work is under NDA and lives in private repositories, so what you see here is a small slice. I'm happy to walk through architecture and design decisions in conversation.
+
+### 🤝 Connect
+
+<a href="https://linkedin.com/in/aldamian" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-aldamian-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
